@@ -50,8 +50,10 @@
   "lint-staged": {
     "*.{js,jsx,mjs,cjs,ts,tsx}": [
       "eslint --fix",
-      "prettier --write"
+      "prettier --write",
+      "vitest related --run --passWithNoTests"
     ],
-    "*.{css,md,json}": "prettier --write"
+    "*.{css,md,json,yml,yaml}": "prettier --write",
+    ".prettierrc": "prettier --write"
   }
 }
